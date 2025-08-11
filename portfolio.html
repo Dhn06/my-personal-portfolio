@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My personal portfolio</title>
+    <link rel="stylesheet" href="./output.css">
+</head>
+<body>
+    <nav>
+        <ul class="navbar">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#port">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <main class="md:relative md:top-32">
+        <section id="home">
+            <header class="header">
+                <img src="./images/profile-pic.jpeg" alt="persson">
+                <h1><span class="text-blue-500 border-b-8 border-dashed">Ya</span>haya Mustapha</h1>
+                <p>i am a Fullstack developer with skills in React,JavaScript,Flask,
+                    Java and Python. </p>
+            </header>
+        </section>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <div>
+                <p>i am a passionate developer with a keen interest in buidling scalable web 
+                applications.I enjoy working with both front-end and back-end technologies.</p>
+
+                <p>My journey in web development started with learning HTML,CSS and 
+                    JavaScript.over the years,I have expanded my skills set to include
+                framework like React for front-end development and Flask for back-end 
+                services.</p>
+
+                <p>In my freetime i love to explore new technologies,contribute to
+                    open-source projects,improve my skills through continous learning.</p>
+
+                    <p>Feel free to connect with me on my social media platforms or my
+                        email.</p>
+                    </div>
+
+            </section>
+
+            
+             <h2>recent projects</h2>
+            <section id class="projects">
+                <div class="project">
+                    <h3>Project 1</h3>
+                    <p>A web application built with React and Flask that allows users
+                        to manaage their task efficiently. <a 
+                        href="#">View more on Github</a></p>
+                </div>
+
+                 <div class="project">
+                    <h3>Project 2</h3>
+                    <p>A personal blog created with HTML,CSS and JavaScript
+                         showcasing my thoughts on technology and programming.  <a 
+                        href="#">View more on Github</a></p>
+                </div>
+
+
+                 <div class="project">
+                    <h3>Project 3</h3>
+                    <p>A mobile-responsive portfolio website dsigned to 
+                        highlight my skills and projects,built with HTML,CSS and JavaScript.  <a 
+                        href="#">View more on Github</a></p>
+                </div>
+
+
+                 <div class="project">
+                    <h3>Project 4</h3>
+                    <p>An e-commerce site developed with JavaScript featuring
+                        a user-friendly interface and secured payments options.  <a 
+                        href="#">View more on Github</a></p>
+                </div>
+
+            </section>
+
+            <section id="contact">
+                <h2>Contact Me</h2>
+                <form>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+          
+
+                     <button type="submit">Send Message</button>
+                </form>
+            </section>
+    </main>
+</body>
+</html>
